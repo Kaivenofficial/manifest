@@ -2,7 +2,7 @@
 
 One input in. Every part listed, landed, switched on. Then the camera goes inside.
 
-![Claude Code x MANIFEST: a city, a dungeon and a PC from one skill](docs/img/banner.jpg)
+![Claude Code skill MANIFEST: from any input to a 3D world](docs/img/banner.jpg)
 
 MANIFEST is a free Claude Code skill. Give it one input, an address, a sketch, a parts list or a single line of text, and it builds the thing in Blender from code: no downloaded models. The parts fly in and land on top of the input while a counter counts every one. Then one switch turns it on, the camera dives inside and follows something that moves, and the last frames show numbers the model computed.
 
