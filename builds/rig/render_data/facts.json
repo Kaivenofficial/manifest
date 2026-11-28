@@ -1,0 +1,20 @@
+{
+ "gpu_len_mm": 310,
+ "gpu_clear_mm": 35,
+ "draw_w": 730,
+ "psu_w": 1000,
+ "headroom_pct": 27,
+ "fans_in": 3,
+ "fans_out": 4,
+ "fans": 10,
+ "rad_mm": 360,
+ "ram": 4,
+ "swarm": 938,
+ "rotors": 10,
+ "screws": 39,
+ "thumbscrews": 4,
+ "strands": 40,
+ "cables": 9,
+ "smd": 521,
+ "parts": 1033
+}

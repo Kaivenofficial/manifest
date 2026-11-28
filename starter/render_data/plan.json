@@ -1,0 +1,23 @@
+{
+  "name": "WHEEL",
+  "title": "one line of text into a Ferris wheel that turns",
+  "input": {"kind": "line of text", "detail": "ferris wheel, 12 cabins, 9 m radius"},
+  "unit": "parts",
+  "scale": "1:100",
+  "film": {"fps": 30, "frames": 360},
+  "spec": {"scale": 100, "radius_m": 9.0, "cabins": 12, "spokes": 24, "bulbs_per_spoke": 6, "turn_s": 12.0},
+  "acts": [
+    {"key": "input", "t0": 0.0, "t1": 0.8, "what": "the card with the one line fills the frame"},
+    {"key": "build", "t0": 0.8, "t1": 5.6, "what": "deck, legs, wheel, cabins and bulbs land"},
+    {"key": "switch", "t0": 5.6, "t1": 7.2, "what": "dusk falls, the bulbs light from the hub out, the wheel starts to turn"},
+    {"key": "dive", "t0": 7.2, "t1": 10.6, "what": "the camera rides one cabin over the top"},
+    {"key": "proof", "t0": 10.6, "t1": 12.0, "what": "the wheel from the front with its numbers"}
+  ],
+  "groups": [
+    {"key": "base", "label": "DECK", "t0": 0.8, "t1": 1.7},
+    {"key": "legs", "label": "LEGS", "t0": 1.5, "t1": 2.4},
+    {"key": "wheel", "label": "WHEEL", "t0": 2.2, "t1": 4.0},
+    {"key": "cabins", "label": "CABINS", "t0": 3.8, "t1": 4.8},
+    {"key": "bulbs", "label": "BULBS", "t0": 4.4, "t1": 5.5}
+  ]
+}

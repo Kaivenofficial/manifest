@@ -1,0 +1,26 @@
+{
+ "buildings": 33974,
+ "parts": 45645,
+ "heights_measured": 0.9448,
+ "streets_km": 889.6,
+ "trees": 60594,
+ "trees_osm": 20240,
+ "road_ways": 9303,
+ "pin": [
+  -1927.8574618334594,
+  3983.0470495006375
+ ],
+ "hx": 3150.0,
+ "hy": 4500.0,
+ "px": 1.5,
+ "tex": [
+  4200,
+  6000
+ ],
+ "dmax": 12114.393379545327,
+ "water_towers": 2683,
+ "roof_boxes": 23414,
+ "tallest": 541.0,
+ "scale": 5000,
+ "attribution": "Map data (c) OpenStreetMap contributors, ODbL"
+}
