@@ -1,5 +1,5 @@
-"""Render a build on rented GPUs with Modal (Blender 5.2.2 Cycles, OptiX). Optional: tools/render_local.py
-does the same on your own machine.
+"""Render a build on several GPUs at once with Modal (Blender 5.2.2 Cycles, OptiX). Optional: tools/render_local.py
+does the same on your own graphics card.
 
 The build is picked with MANIFEST_BUILD (a folder under the skill root). Frames come back as JPEG quality 96
 into <build>/frames/fNNNN.jpg; a second run renders only the frames that are still missing.

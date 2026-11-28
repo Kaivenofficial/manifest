@@ -27,7 +27,7 @@ Four builds ship as working code. Read the closest one before starting a new one
 
 ## Setup
 
-Blender 5.x on the PATH or in `BLENDER` (the films used 5.2.2). Python 3 with `pip install -r requirements.txt` (numpy, Pillow, numba, imageio-ffmpeg). A GPU is optional: `tools/render_local.py` renders on this machine, `tools/modal_render.py` rents GPUs (docs/RENDER.md).
+Blender 5.x on the PATH or in `BLENDER` (the films used 5.2.2). Python 3 with `pip install -r requirements.txt` (numpy, Pillow, numba, imageio-ffmpeg). A graphics card is only needed for final frames: `tools/render_local.py` renders on this machine, and `tools/modal_render.py` can spread the same frames over several GPUs with Modal (docs/RENDER.md).
 
 First run, a minute or two on a CPU:
 
@@ -67,7 +67,7 @@ Work in this order. Stop after step 2 and after step 12 and wait for the user.
 8. **Look at one still per act**: `--shots "film@<t>,..."` at low samples, then `python tools/sheet.py`. Fix light and camera here. Measure the dark and the blown share, do not judge them.
 9. **Clear the camera's way.** Cast rays from the camera along its whole dive (`--camcheck` in the big builds) and list the parts that fly within 22 cm of the lens during the build (`--flycheck` in RIG).
 10. **HUD and score from the manifest.** `kit/hud.py` draws the group checklist, the counter, the captions and the proof. `kit/autoscore.py` writes a score from the same events and drives it to -14 LUFS. Start from both, then add what this build does.
-11. **Render probes, then the film.** One frame per act and every risky moment first. Then all frames, in chunks, locally or on rented GPUs.
+11. **Render probes, then the film.** One frame per act and every risky moment first. Then all frames, in chunks. A render that stops picks up where it left off.
 12. **Compose and check the film itself**: `python tools/compose.py <build>`, then `python tools/film_check.py <build>/out/<name>.mp4 --sheet sheet.jpg`. Show the user the film, both check reports and the sheet.
 
 ## Check
@@ -119,7 +119,7 @@ Every one of these is a mistake that reached a render. `docs/LESSONS.md` has the
 ## Tools
 
 - `tools/render_local.py`: `--manifest`, `--shots`, `--frames` on this machine; skips frames that exist.
-- `tools/modal_render.py`: the same frames on rented GPUs, in parallel.
+- `tools/modal_render.py`: the same frames on several GPUs at once, with Modal.
 - `tools/manifest_check.py`, `tools/manifest_card.py`: grade and draw a manifest.
 - `tools/compose.py`: HUD over the frames, score under them, one mp4. `--sheet` for a contact sheet.
 - `tools/film_check.py`: grade the mp4. `tools/sheet.py`: a contact sheet of stills.

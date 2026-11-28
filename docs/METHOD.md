@@ -22,7 +22,7 @@ If the picture, the counter and the sound each kept their own idea of the film, 
 - `Uniforms` hands the second to the materials, so a landing spark, a wave of light and a camera move agree;
 - a time warp for slow motion is one function that fans, particles and coolant all read.
 
-Because nothing depends on the previous frame, any frame can be rendered alone, on any machine, in any order. That is what makes probes cheap and rented GPUs simple.
+Because nothing depends on the previous frame, any frame can be rendered alone, on any machine, in any order. That is what makes probes quick and lets several cards share one film.
 
 ## Five acts
 

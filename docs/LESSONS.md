@@ -33,9 +33,9 @@ The second render fixed all three: every part now grows from 15% during the firs
 - **One clock for slow motion.** The fans, the air streaks and the coolant read one warped time tau(t), so they slow down and speed up together and nothing drifts.
 - **A camera that went through buildings.** A Catmull-Rom spline overshoots its keys. In HOMETOWN that put the camera inside towers. `CamPath` is a monotone cubic: it never goes past a key. Worst gap after the fix: 2.4 mm at 1:5,000, zero frames inside a building.
 
-## Cost
+## Render time
 
-- **Fire.** Volumetric flames cost 25 to 29 s a frame inside DELVE. Three nested emissive shells cut by animated noise look the same at this size: 11 to 14 s.
+- **Fire.** Volumetric flames took 25 to 29 s a frame inside DELVE. Three nested emissive shells cut by animated noise look the same at this size: 11 to 14 s.
 - **Desk grain.** Fine wood grain under a moving camera gave moire. Coarse grain, no bump.
 - **Air streaks near the lens.** A streak 3 cm from the camera is a blob of bokeh the size of the frame. They fade out below 10 cm and are gone at 3.
 

@@ -145,7 +145,7 @@ for body, size, dy in ((PLAN["input"]["detail"], 0.006, -0.0035), ("ONE LINE IN"
 BG = b3.world_color(scene, (0.62, 0.7, 0.85), 0.4)
 KEY = b3.area("Key", (-0.55, -0.75, 0.95), (0.0, 0.0, 0.1), 0.7, 0.7, 25.0, (1.0, 0.97, 0.92))
 RIM = b3.area("Rim", (0.6, 0.75, 0.5), (0.0, 0.0, 0.12), 0.5, 0.5, 18.0, (0.8, 0.88, 1.0))
-GLOW = b3.point("HubGlow", (0.0, -0.07, PT.HZ), 0.0, PT.WARM, 0.02)
+GLOW = b3.point("HubGlow", (0.0, -0.14, PT.HZ + 0.02), 0.0, PT.WARM, 0.03)  # far enough in front that the hub itself does not blow out
 for L in (KEY, RIM, GLOW):
     L.visible_glossy = False  # soft boxes and helper lights must not show up as shapes in gloss
 DAY, DUSK = np.array((0.62, 0.7, 0.85)), np.array((0.07, 0.1, 0.24))
@@ -157,7 +157,7 @@ def lights_at(t):
     BG.inputs["Strength"].default_value = 0.4 + 0.15 * d
     KEY.data.energy = 25.0 * (1.0 - 0.6 * d)
     RIM.data.energy = 18.0 * (1.0 - 0.3 * d)
-    GLOW.data.energy = 1.4 * sstep(t, T_SW, T_SW + 1.0)
+    GLOW.data.energy = 3.0 * sstep(t, T_SW, T_SW + 1.0)
 
 
 # ------------------------------------------------------------------ camera: card, pull back, orbit, hero, ride, proof

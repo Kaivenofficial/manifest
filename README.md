@@ -75,10 +75,10 @@ python tools/sheet.py starter/checks/shots starter/checks/shots.jpg 5 480
 ## What ships
 
 - `kit/`: the engine. Geometry in numpy, the part swarm, time-driven materials, a camera path that cannot overshoot, the manifest, a HUD and a score that read it.
-- `tools/`: render locally or on rented GPUs, check a manifest, draw its shape, compose the film, check the film.
+- `tools/`: render on your own graphics card, check a manifest, draw its shape, compose the film, check the film.
 - `starter/`: WHEEL, the template.
 - `builds/hometown`, `builds/delve`, `builds/rig`: the three films as code, each with its own README.
-- `docs/`: the method, the manifest format, the prompts, the lessons with their numbers, the render notes and what the three films cost (about $15 of rented GPU for 72 seconds).
+- `docs/`: the method, the manifest format, the prompts, the lessons with their numbers, and the render notes with the time per frame of each film.
 
 ## Honest notes
 
